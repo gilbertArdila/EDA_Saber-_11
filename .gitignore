@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Datasets pesados (evitar subir archivos CSV/Excel originales de gran tamaño)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/raw/
+
+# Archivos temporales de Microsoft Office / Word
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
