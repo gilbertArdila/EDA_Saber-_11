@@ -1,6 +1,6 @@
-# 📊 Análisis Estadístico y Modelado Predictivo: Resultados Saber 11 (2019-2)
+# 📊 Análisis Estadístico y Modelado Predictivo: Resultados Saber 11
 
-Este repositorio contiene el análisis exploratorio de datos (EDA), pruebas de hipótesis (frecuentistas y bayesianas) y un modelo de regresión lineal múltiple sobre los resultados de las pruebas **Saber 11 (periodo 2019-2)** en Colombia. 
+Este repositorio contiene el análisis exploratorio de datos (EDA), pruebas de hipótesis (frecuentistas y bayesianas) y un modelo de regresión lineal múltiple sobre los resultados de las pruebas **Saber 11** en Colombia. 
 
 El estudio se enfoca en comprender los factores socioeconómicos, tecnológicos e institucionales que inciden en el desempeño académico (`PUNT_GLOBAL`), con especial énfasis en instituciones educativas de carácter **No Oficial** ubicadas en **Bogotá D.C.** y **Cali**.
 
@@ -82,5 +82,4 @@ El proyecto aborda cuatro preguntas principales mediante rigor estadístico:
 
 ## 📄 Licencia y Créditos
 
-* **Fuente de Datos:** Instituto Colombiano para la Evaluación de la Educación (ICFES) - Datos Abiertos.
 * Este proyecto fue desarrollado con fines académicos y de investigación estadística.
